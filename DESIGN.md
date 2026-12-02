@@ -35,13 +35,13 @@ The palette comes from the roses in film frame 2:02:57.
 
 The seven backgrounds move from the station and dominoes to the rose train, tunnel and Westminster, then up to Lady Justice and a rooftop window:
 
-- `01-station.png`
-- `02-dominoes.png`
-- `03-rose-train.png`
-- `04-tunnel.png`
-- `05-westminster.png`
-- `06-justice.png`
-- `07-rooftops.png`
+- `01-station.webp`
+- `02-dominoes.webp`
+- `03-rose-train.webp`
+- `04-tunnel.webp`
+- `05-westminster.webp`
+- `06-justice.webp`
+- `07-rooftops.webp`
 
 ## Guardrails
 
