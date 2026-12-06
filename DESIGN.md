@@ -45,4 +45,4 @@ The seven backgrounds move from the station and dominoes to the rose train, tunn
 
 ## Guardrails
 
-Keep large surfaces blue-black and keep crimson rare. Reserve error red for errors and urgency; use crimson only for focus, active markers and selection outlines. Keep other surfaces flat, with Cava's requested ramp as the single gradient. Do not add extra backgrounds, Lua files or terminal configuration files.
+Keep large surfaces blue-black and keep crimson rare. Reserve error red for errors and urgency; use crimson only for focus, active markers and selection outlines. Keep other surfaces flat, with Cava's ramp as the single gradient.
