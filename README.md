@@ -11,8 +11,6 @@ A night-time London Omarchy theme drawn as 1930s Underground travel posters. A d
 
 ![Scarlet Carson Omarchy theme preview](preview.png)
 
-![Scarlet Carson unlock screen mockup: a single lit station lamp whose light falls onto the password box](preview-unlock.png)
-
 ## Install
 
 ```bash
@@ -22,8 +20,7 @@ omarchy theme install https://github.com/Devis99/omarchy-scarlet-carson-theme
 ## What's Included
 
 - Core Omarchy colours, an ivory window border and a matching bar, menu, launcher and popups.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus matching icons.
-- A Plymouth unlock image of one lit station lamp above the password box.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
 - A 7-wallpaper set in `backgrounds/`, with a lamp-lighting intro video for the first one.
 - The palette as a Base24 scheme in `scarlet-carson-base24.yaml`.
 

@@ -28,7 +28,7 @@ The palette comes from the roses in film frame 2:02:57.
 - The bar shares the window ground. Active workspace and active indicators use crimson sparingly.
 - Menu and launcher selected rows use wine fill, mask-ivory text and a 1px crimson outline. Borders stay solid.
 - Cava alone uses a colour ramp: wine through crimson and brass to ivory. btop uses muted frames, wine-to-crimson-to-brass graphs, wine selection and brass upload.
-- GTK, Zen, Zed and Base24 use the same roles. Icons use Yaru-red.
+- GTK, Zen, Zed and Base24 use the same roles.
 - In Vencord, crimson marks states and focus; it never draws structural frames or dividers.
 
 ## Wallpapers
